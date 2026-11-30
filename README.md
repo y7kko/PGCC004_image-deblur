@@ -1,6 +1,6 @@
 # Desborramento de imagens
 
-Códigos desenvolvidos durante a disciplina **PGCC004 - Problemas Inversos Discretos (Teoria e Aplicação)**.
+Códigos desenvolvidos durante a disciplina **PGCC004 - Problemas Inversos Discretos (Teoria e Aplicação)**, ofertada pelo **Programa de Pós-Graduação em Ciência da Computação - UFSM**.
 
 ## Resumo
 
