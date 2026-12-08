@@ -6,6 +6,9 @@ Códigos desenvolvidos durante a disciplina **PGCC004 - Problemas Inversos Discr
 
 O repositório se concentra em reproduzir técnica de desborramento de imagens utilizando regularização de Tikhonov, utilizando abordagem proposta por (Kamm, Nagy, 1998) [1]. A técnica é testada utilizando o conjunto de dados "I Can See Clearly Now" [2], utilizando GCV para escolha do parâmetro de regularização. Por fim, a abordagem de (Kamm, Nagy, 1998) é comparada com o método dos gradientes conjugados (CGLS).
 
+![Uma figura com quatro variações da mesma imagem (a foto de uma embarcação). Em ordem: A imagem original e nítida, a imagem borrada utilizada como dado de entrada nos métodos, a imagem desborrada utilizando abordagem de Kamm e Nagy e, por fim, a imagem desborrada utilizando a técnica CGLS](example.png)
+
+
 ## O problema
 
 Uma imagem borrada $\mathbf{G}$ pode ser representada pela convolução de uma *Point Spread Function* (PSF) com a imagem nítida $\mathbf{F}$, que deseja-se encontrar
