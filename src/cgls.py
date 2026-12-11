@@ -59,8 +59,11 @@ class CGLS():
 
     def plot_lcurve(self,):
         plt.plot(self.res_norm,self.sol_norm,marker='x')
+        plt.xscale('log')
+        plt.yscale('log')
         plt.ylabel('$\\|X\\|_2$')
         plt.xlabel('$\\|F_\\mathrm{true}- H*X\\|_2$')
+        plt.grid()
 
     def __getitem__(self, key):
         return self.cgls_sols[key]
